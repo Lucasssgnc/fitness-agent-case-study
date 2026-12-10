@@ -8,13 +8,15 @@ This repository is a **static technical portfolio**, not the Fitness Agent appli
 
 ## Explore
 
-- [Recruiter overview](index.html)
-- [Interactive architecture map](architecture.html?theme=dark) — select a component, then use **Explain** for responsibilities, dependencies, validation status and source references.
-- [MCP transaction sequence](sequence.html) — follow `fitness_record_meal` through validation, idempotency, commit and rollback behavior.
+**[Open the interactive portfolio](https://lucasssgnc.github.io/fitness-agent-case-study/)**
 
-The HTML files open locally without a build step. GitHub's repository file viewer shows HTML as a file; the interactive experience is intended for local opening or a future GitHub Pages deployment.
+- [Recruiter overview](https://lucasssgnc.github.io/fitness-agent-case-study/)
+- [Interactive architecture map](https://lucasssgnc.github.io/fitness-agent-case-study/architecture.html?theme=dark) — select a component, then use **Explain** for responsibilities, dependencies, validation status and source references.
+- [MCP transaction sequence](https://lucasssgnc.github.io/fitness-agent-case-study/sequence.html) — follow `fitness_record_meal` through validation, idempotency, commit and rollback behavior.
 
-<a href="landing.html"><img src="assets/landing-mobile.png" width="250" alt="Mobile preview of the recruiter overview"></a>
+The interactive portfolio is live on [GitHub Pages](https://lucasssgnc.github.io/fitness-agent-case-study/). GitHub's repository viewer displays HTML as source code, so use the Pages links above to explore the rendered site. The HTML files also work locally without a build step.
+
+<a href="https://lucasssgnc.github.io/fitness-agent-case-study/"><img src="assets/landing-mobile.png" width="250" alt="Mobile preview of the recruiter overview"></a>
 
 ![Architecture map with three independent entries](architecture.png)
 
