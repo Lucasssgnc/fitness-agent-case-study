@@ -1,5 +1,7 @@
 # Fitness Agent — AI Engineering Case Study
 
+[Read this README in Spanish](README.es.md). The portfolio opens in English by default; the EN/ES selector keeps the chosen language across the overview, architecture and MCP sequence.
+
 **Reliable state for conversational AI.** Fitness Agent explores a practical boundary: ChatGPT interprets natural language and resolves ambiguity, while a deterministic Python backend records facts, applies domain rules and returns authoritative results. A Next.js PWA and an independent follow-up worker use the same application services.
 
 Designed and developed by Lucas Guinnot Cumplido · [GitHub](https://github.com/Lucasssgnc) · [LinkedIn](https://es.linkedin.com/in/lucas-guinnot-cumplido-0b4263329)
@@ -41,3 +43,4 @@ The source reference is **local commit** `52f3454928ff9299b8b0d98f532bf37d72d353
 The diagrams do **not** establish current production health, Web Push provider acceptance or notification display on an iPhone. No deployment claim is made.
 
 Read [technical decisions](docs/TECHNICAL_DECISIONS.md), the [validation report](docs/VALIDATION_REPORT.md), [attributions](docs/ATTRIBUTIONS.md) and [future publication instructions](docs/PUBLISHING.md).
+
